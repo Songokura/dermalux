@@ -30,7 +30,27 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;1,300&family=Onest:wght@400;500;600&display=swap">
 <link rel="preload" as="image" href="assets/img/hero-2.webp" media="(min-width:761px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/img/hero-m-2.webp" media="(max-width:760px)" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=20261102-1">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5KMK9FKX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  window.AW_CONV = {
+    phone: 'AW-18619752866/HP23COLmwsgdEKLDy65F',
+    contact: 'AW-18619752866/XmdUCOeRvsgdEKLDy65F',
+    form: 'AW-18619752866/pD39CNz1wsgdEKLDy65F'
+  };
+  function gtag_report_conversion(url, sendTo) {
+    gtag('event', 'conversion', {
+      'send_to': sendTo || window.AW_CONV.phone,
+      'value': 1.0,
+      'currency': 'USD',
+      'transport_type': 'beacon'
+    });
+    return false;
+  }
+</script>
+<link rel="stylesheet" href="styles.css?v=20261209-1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -675,6 +695,6 @@
   <a href="https://www.instagram.com/dr_gulmira_cosmetolog_/" target="_blank" rel="noopener" aria-label="Instagram" style="border-left:1px solid rgba(255,255,255,.14)"><svg aria-hidden="true"><use href="#ic-ig"/></svg></a>
 </nav>
 
-<script src="script.js?v=20261102-1" defer></script>
+<script src="script.js?v=20261209-1" defer></script>
 </body>
 </html>
